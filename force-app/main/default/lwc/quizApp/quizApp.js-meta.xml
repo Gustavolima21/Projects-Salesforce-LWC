@@ -4,7 +4,7 @@
     <isExposed>true</isExposed>
     <targets>
         <target>
-            Lightning__AppPage
+            lightning__AppPage
         </target>
     </targets>
 
